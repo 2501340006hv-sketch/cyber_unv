@@ -1,0 +1,9 @@
+echo "# cyber_unv" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/2501340006hv-sketch/cyber_unv.git
+git push -u origin main f
+a
+    
